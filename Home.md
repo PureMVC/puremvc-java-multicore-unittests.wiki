@@ -9,7 +9,7 @@ Production - [Version 1.0.6](https://github.com/PureMVC/puremvc-java-multicore-u
 
 ## Platforms / Technologies
 * [JUnit](https://github.com/KentBeck/junit)
-* [Java](http://en.wikipedia.org/wiki/Java_(programming_language\))
+* [Java](http://en.wikipedia.org/wiki/Java_(programming_language))
 
 ## Features 
 Tested are ...
